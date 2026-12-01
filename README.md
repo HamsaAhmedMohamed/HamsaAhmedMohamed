@@ -1,13 +1,13 @@
 <h1 align="center">Hamsa Ahmed Mohamed</h1>
 <p align="center"><strong>Machine Learning &amp; Data Science</strong><br>Copenhagen, Denmark</p>
 
-I like questions where I can check a model’s answer against something concrete. For an AI that draws outlines on eye images, that means comparing its confidence score with how closely its outline matches the reviewers’ markings. For a textbook assistant, it means giving the reader the page where the answer came from.
+As AI gets better at writing code, I believe the most valuable skills are deciding what to build, planning how to build it, and spotting where the result falls short. My degree in Machine Learning and Data Science gives me insight into how models learn from data and why they can give confident answers that turn out to be wrong. My mission is to use that understanding to evaluate new models, test their limits, and improve how they solve real problems.
 
 ## Education
 
-**BSc in Machine Learning and Data Science** · University of Copenhagen · February 2026
+**BSc in Machine Learning and Data Science** · University of Copenhagen 
 
-My degree combined probability, statistics, algorithms and machine learning. In my bachelor’s thesis, I used that background to test a trade-off: could a model get better at grouping similar images even as it got worse at reproducing them?
+My degree combined probability, statistics, algorithms, machine learning and Deep Learning.
 
 ## Featured project · How much should we trust an AI’s confidence score?
 
